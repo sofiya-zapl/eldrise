@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Startseite – Eldrise</title>
+  <!-- INSERT TEXT: Meta-Beschreibung dieser Seite (ca. 150 Zeichen) -->
+  <meta name="description"
+    content="Desktop-Software zur Erstellung, Verwaltung und Visualisierung von Familienstammbäumen">
+  <link rel="icon" href="assets/img/logo-eldrise.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===== Cookie-Banner (Attrappe, auf allen Seiten identisch) ===== -->
+  <section id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title"
+    aria-describedby="cookie-text" tabindex="-1" hidden>
+    <div class="container cookie-inner">
+      <p id="cookie-title" class="cookie-title">Cookie-Einstellungen</p>
+      <!-- INSERT TEXT: Kurzer Hinweistext zum Einsatz von Cookies inkl. Verweis auf die Datenschutzerklärung -->
+      <p id="cookie-text" class="cookie-text">Wir verwenden technisch notwendige Cookies für den Betrieb dieser Website.
+        Optionale Cookies für Analyse und Marketing setzen wir nur mit Ihrer Zustimmung ein. Sie können Ihre Auswahl
+        jederzeit ändern. Weitere Infos finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn--primary" data-cookie="accept-all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--primary" data-cookie="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-cookie="toggle-prefs" aria-expanded="false"
+          aria-controls="cookie-prefs">Einstellungen anpassen</button>
+      </div>
+      <form id="cookie-prefs" class="cookie-prefs" hidden>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <div class="check">
+            <input type="checkbox" id="cookie-necessary" checked disabled aria-describedby="cookie-necessary-text">
+            <label for="cookie-necessary">Technisch notwendig (immer aktiv)</label>
+            <!-- INSERT TEXT: Beschreibung der technisch notwendigen Cookies -->
+            <p id="cookie-necessary-text">Diese Cookies sind für die Grundfunktionen der Website erforderlich und können
+              nicht deaktiviert werden</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-analytics" aria-describedby="cookie-analytics-text">
+            <label for="cookie-analytics">Analyse-Tools</label>
+            <!-- INSERT TEXT: Beschreibung der Analyse-Cookies -->
+            <p id="cookie-analytics-text">Helfen uns zu verstehen, wie unsere Website genutzt wird, damit wir den
+              Webshop verbessern können</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-marketing" aria-describedby="cookie-marketing-text">
+            <label for="cookie-marketing">Marketing</label>
+            <!-- INSERT TEXT: Beschreibung der Marketing-Cookies -->
+            <p id="cookie-marketing-text">Werden verwendet, um passende Hinweise und Angebote zu unseren
+              Software-Editionen anzuzeigen</p>
+          </div>
+        </fieldset>
+        <div><button type="submit" class="btn btn--secondary">Auswahl speichern</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Header (auf allen Seiten identisch) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eldrise – Startseite">
+        <img src="assets/img/logo-eldrise.svg" alt="" width="26" height="32">
+        <span>Eldrise</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="hauptnavigation">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <nav id="hauptnavigation" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Startseite</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div>
+          <h1 id="hero-title">Eldrise</h1>
+          <!-- INSERT TEXT: Kurzer Untertitel / Nutzenversprechen (1–2 Sätze) -->
+          <p class="hero-lead">Desktop-Software zur Erstellung, Verwaltung und Visualisierung von Familienstammbäumen
+          </p>
+          <div class="hero-actions">
+            <!-- INSERT TEXT: Beschriftung des Haupt-Buttons -->
+            <a class="btn btn--primary" href="#editionen">Editionen ansehen</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- INSERT IMAGE: UI-Mockup / Screenshot der Anwendung; alt-Text anpassen -->
+          <img src="assets/img/eldrise-stammbaum-ansicht.webp"
+            alt="Programmfenster von Eldrise mit dem Stammbaum der Familie Weber über drei Generationen; rechts die Detailansicht zu Thomas Weber mit Geburtsdatum, Partnerin sowie Dokumenten und Fotos."
+            width="1264" height="848" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Funktionen ===== -->
+    <section class="section" id="funktionen" aria-labelledby="funktionen-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="funktionen-title">Funktionen</h2>
+          <!-- INSERT TEXT: Einleitung zum Funktionsüberblick -->
+          <p>Alle Werkzeuge für Ihre Familiengeschichte übersichtlich an einem Ort</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 1 – Titel und Kurzbeschreibung -->
+            <h3>Personen &amp; Ereignisse</h3>
+            <p>Erfassen von Personen, Beziehungen und Ereignissen</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 2 – Titel und Kurzbeschreibung -->
+            <h3>Biografien &amp; Geschichten</h3>
+            <p>Speicherung biografischer Informationen, Geschichten und Erinnerungen</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 3 – Titel und Kurzbeschreibung -->
+            <h3>Fotos &amp; Dokumente</h3>
+            <p>Hinzufügen von Fotos, Dokumenten und Quellenangaben zu Personen</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 4 – Titel und Kurzbeschreibung -->
+            <h3>Import &amp; Export</h3>
+            <p>Import und Export im offenen GEDCOM-Format sowie Export als PDF oder Bild</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 5 – Titel und Kurzbeschreibung -->
+            <h3>Zeitleiste &amp; Stammbaum</h3>
+            <p>Übersichtliche Zeitleiste und grafische Darstellung des Stammbaums</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Funktion 6 – Titel und Kurzbeschreibung -->
+            <h3>Cloud-Synchronisation</h3>
+            <p>Optional: Cloud-Synchronisation</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zielgruppe ===== -->
+    <section class="section" id="zielgruppe" aria-labelledby="zielgruppe-title">
+      <div class="container audience">
+        <div class="section-head">
+          <h2 id="zielgruppe-title">Für wen ist Eldrise?</h2>
+          <p>Für alle, die sich für ihre Familiengeschichte interessieren und ihre familiären Beziehungen, Erinnerungen
+            und historischen Informationen festhalten möchten.</p>
+        </div>
+        <!-- INSERT IMAGE: Foto zur Zielgruppe; alt-Text bei Bedarf anpassen -->
+        <img class="audience-photo" src="assets/img/familie-am-laptop.jpg"
+          alt="Eine Familie sitzt gemeinsam auf dem Sofa: Zwei Erwachsene und zwei Mädchen schauen auf einen Laptop."
+          width="1200" height="800" loading="lazy">
+        <ul class="audience-list">
+          <li><strong>Privatpersonen</strong>, die ihre eigene Familiengeschichte erforschen und übersichtlich
+            dokumentieren möchten.</li>
+          <li><strong>Familien</strong>, die Erinnerungen und historische Dokumente langfristig bewahren möchten.</li>
+          <li><strong>Hobby-Genealogen</strong>, die Quellen, Registereinträge und Stammbäume strukturiert verwalten.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Editionen & Preise ===== -->
+    <section class="section" id="editionen" aria-labelledby="editionen-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="editionen-title">Editionen &amp; Preise</h2>
+          <!-- INSERT TEXT: Einleitung zu den Editionen (inkl. Hinweis zu Steuern, falls nötig) -->
+          <p>Wählen Sie die passende Edition für Ihre Familiengeschichte</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card price-card" aria-labelledby="edition-free">
+            <h3 id="edition-free">Free</h3>
+            <p class="price">0 € <small>kostenlos</small></p>
+            <!-- INSERT TEXT: Kurzbeschreibung der Edition „Free“ -->
+            <p>Kostenlose Basislizenz</p>
+            <!-- INSERT TEXT: Leistungsumfang der Edition „Free“ (Listenpunkte) -->
+            <ul>
+              <li>- Grundfunktionen (Vor- und Nachname, Geburts- und Todestag)</li>
+              <li>- Max. 10 Personen in einem Stammbaum</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" data-checkout data-product="Free"
+              data-price="0 € kostenlos">Free auswählen</button>
+          </article>
+          <article class="card price-card" aria-labelledby="edition-pro">
+            <h3 id="edition-pro">Pro</h3>
+            <p class="price">49 € <small>einmalig</small></p>
+            <!-- INSERT TEXT: Kurzbeschreibung der Edition „Pro“ -->
+            <p>Erweiterte Nutzungslizenz</p>
+            <!-- INSERT TEXT: Leistungsumfang der Edition „Pro“ (Listenpunkte) -->
+            <ul>
+              <li>- Unbegrenzte Anzahl an Personen in einem Stammbaum</li>
+              <li>- Alle Grundfunktionen sowie Fotos, Dokumente, Audio und Zeitleiste</li>
+              <li>- Lizenz für 1 Person auf bis zu 3 Geräten</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" data-checkout data-product="Pro"
+              data-price="49 € einmalig">Pro kaufen</button>
+          </article>
+          <article class="card price-card" aria-labelledby="edition-addon">
+            <h3 id="edition-addon">Add-on Cloud</h3>
+            <p class="price">2,99 € <small>pro Monat</small></p>
+            <!-- INSERT TEXT: Kurzbeschreibung der Edition „Add-on“ -->
+            <p>Abo zur Pro-Edition für Synch</p>
+            <!-- INSERT TEXT: Leistungsumfang der Edition „Add-on“ (Listenpunkte) -->
+            <ul>
+              <li>- Ende-zu-Ende-verschlüsselte Cloud-Synchronisation und Backup</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" data-checkout data-product="Add-on"
+              data-price="2,99 € pro Monat">Add-on kaufen</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Demo-Kaufabschluss (Attrappe, wird von script.js geöffnet) ===== -->
+    <dialog id="checkout-dialog" class="modal" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">Auswahl bestätigen</h2>
+      <p class="modal-summary">
+        <strong data-checkout-name></strong>
+        <span data-checkout-price></span>
+      </p>
+      <!-- INSERT TEXT: Hinweis im Bestätigungsdialog (z. B. Demo-Hinweis, Verweis auf Lizenz) -->
+      <p class="modal-note">Hinweis: Dies ist eine Demo-Website. Mit der Bestätigung wird kein echter Kauf ausgelöst.
+      </p>
+      <!-- INSERT TEXT: Bestätigungsmeldung im Attribut data-message -->
+      <p class="form-status" role="status" aria-live="polite" data-checkout-status
+        data-message="Vielen Dank! Dies ist eine Demo-Bestätigung, es wurde keine Bestellung ausgelöst."></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn--primary" data-checkout-confirm>Jetzt bestätigen</button>
+        <button type="button" class="btn btn--secondary" data-checkout-cancel data-label-cancel="Abbrechen"
+          data-label-close="Schließen">Abbrechen</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ===== Footer (auf allen Seiten identisch) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="mediennachweise.html">Mediennachweise</a></li>
+          <li><button type="button" class="footer-cookie" data-cookie-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <!-- INSERT TEXT: Copyright-Zeile -->
+      <p class="footer-note">© 2026 Eldrise Software GmbH</p>
+    </div>
+  </footer>
+</body>
+
+</html>

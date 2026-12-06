@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lizenz – Eldrise</title>
+  <!-- INSERT TEXT: Meta-Beschreibung dieser Seite (ca. 150 Zeichen) -->
+  <meta name="description"
+    content="Lizenzbedingungen für die Nutzung der Software (Free, Pro und Add-on Cloud) inklusive Nutzungsrechten und Haftung">
+  <link rel="icon" href="assets/img/logo-eldrise.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===== Cookie-Banner (Attrappe, auf allen Seiten identisch) ===== -->
+  <section id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title"
+    aria-describedby="cookie-text" tabindex="-1" hidden>
+    <div class="container cookie-inner">
+      <p id="cookie-title" class="cookie-title">Cookie-Einstellungen</p>
+      <!-- INSERT TEXT: Kurzer Hinweistext zum Einsatz von Cookies inkl. Verweis auf die Datenschutzerklärung -->
+      <p id="cookie-text" class="cookie-text">Wir verwenden technisch notwendige Cookies für den Betrieb dieser Website.
+        Optionale Cookies für Analyse und Marketing setzen wir nur mit Ihrer Zustimmung ein. Sie können Ihre Auswahl
+        jederzeit ändern. Weitere Infos finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn--primary" data-cookie="accept-all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--primary" data-cookie="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-cookie="toggle-prefs" aria-expanded="false"
+          aria-controls="cookie-prefs">Einstellungen anpassen</button>
+      </div>
+      <form id="cookie-prefs" class="cookie-prefs" hidden>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <div class="check">
+            <input type="checkbox" id="cookie-necessary" checked disabled aria-describedby="cookie-necessary-text">
+            <label for="cookie-necessary">Technisch notwendig (immer aktiv)</label>
+            <!-- INSERT TEXT: Beschreibung der technisch notwendigen Cookies -->
+            <p id="cookie-necessary-text">Diese Cookies sind für die Grundfunktionen der Website erforderlich und können
+              nicht deaktiviert werden</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-analytics" aria-describedby="cookie-analytics-text">
+            <label for="cookie-analytics">Analyse-Tools</label>
+            <!-- INSERT TEXT: Beschreibung der Analyse-Cookies -->
+            <p id="cookie-analytics-text">Helfen uns zu verstehen, wie unsere Website genutzt wird, damit wir den
+              Webshop verbessern können</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-marketing" aria-describedby="cookie-marketing-text">
+            <label for="cookie-marketing">Marketing</label>
+            <!-- INSERT TEXT: Beschreibung der Marketing-Cookies -->
+            <p id="cookie-marketing-text">Werden verwendet, um passende Hinweise und Angebote zu unseren
+              Software-Editionen anzuzeigen</p>
+          </div>
+        </fieldset>
+        <div><button type="submit" class="btn btn--secondary">Auswahl speichern</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Header (auf allen Seiten identisch) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eldrise – Startseite">
+        <img src="assets/img/logo-eldrise.svg" alt="" width="26" height="32">
+        <span>Eldrise</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="hauptnavigation">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <nav id="hauptnavigation" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container container--narrow page-head">
+      <h1>Lizenz</h1>
+      <!-- INSERT TEXT: Einleitung / Geltungsbereich der Lizenzvereinbarung -->
+      <p>Hier finden Sie die Bedingungen für die Nutzung unserer Software Eldrise</p>
+    </div>
+    <div class="container container--narrow legal">
+      <!-- INSERT TEXT: Stand / Datum der letzten Aktualisierung -->
+      <p class="legal-meta">Stand: 05.12.2026</p>
+
+      <section aria-labelledby="abschnitt-1">
+        <h2 id="abschnitt-1">1. Nutzungsrechte</h2>
+        <div class="prose">
+          <!-- INSERT TEXT: Umfang der eingeräumten Nutzungsrechte je Edition -->
+          <p>Unsere Lizenz zur Nutzung der Software „Eldrise“ ist nicht-exklusiv. Sie als Lizenznehmerin bzw.
+            Lizenznehmer erwerben das Recht, die Software im Rahmen Ihres gewählten Tarifs zu nutzen. Gleichzeitig
+            dürfen wir als Lizenzgeber die Software selbst weiter nutzen und weitere Lizenzen an andere Personen
+            vergeben.<br><br>Mit dem Kauf erwerben Sie nicht die Software selbst, sondern nur das Recht, sie zu nutzen.
+            Sie dürfen die Software im Rahmen Ihres Tarifs auf Ihren eigenen Geräten installieren und ausführen (Free: 1
+            Gerät, Pro: bis zu 3 Geräte), damit Ihre eigenen Stammbäume erstellen und speichern, Daten im GEDCOM-Format
+            importieren und exportieren sowie eine Sicherungskopie anlegen (§ 40 ff. UrhG). Eine Dekompilierung ist nur
+            in den gesetzlich erlaubten Fällen möglich (§ 40e UrhG).&nbsp;<br><br>Sie erwerben nicht das Recht die
+            Software zu verändern, zu verkaufen, zu vermieten oder im Internet für andere bereitzustellen. Eine
+            Sublizenz ist nicht erlaubt - Sie dürfen Ihre Lizenz oder einzelne Nutzungsrechte nicht an Dritte
+            weitergeben oder weiterverkaufen.<br><br>Die Eldrise speichert Ihre Stammbäume und Dokumente grundsätzlich
+            lokal auf Ihrem Gerät und sammelt keine personenbezogenen Daten (wie Namen, E-Mail-Adressen oder
+            Stammbäume). Eine Übertragung erfolgt nur, wenn Sie optional das verschlüsselte Add-on Cloud nutzen.&nbsp;
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="abschnitt-2">
+        <h2 id="abschnitt-2">2. Rechte des Anbieters</h2>
+        <div class="prose">
+          <!-- INSERT TEXT: Vorbehaltene Rechte, Urheber- und Markenrechte -->
+          <p>Eldrise wurde von unserem Team entwickelt. Nach dem Urheberrechtsgesetz (§ 40 ff. UrhG) hat die Eldrise
+            Software GmbH als Dienstgeberin die Werknutzungsrechte an der Software (inklusive Code,
+            Entwicklungsmaterialien und Dokumentation). Alle nicht ausdrücklich eingeräumten Verwertungsrechte (z. B.
+            Bearbeitung, Vervielfältigung, Verbreitung) bleiben bei uns (§ 14 ff. UrhG). Der Quellcode wird nicht
+            veröffentlicht, und es handelt sich nicht um Open-Source-Software. Auch der Name Eldrise, das Baumsymbol und
+            das Olivgrün gehören zu unserem Markenauftritt und dürfen ohne unsere Zustimmung nicht verwendet werden.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="abschnitt-3">
+        <h2 id="abschnitt-3">3. Lizenzbeschränkungen</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Personell:</strong> Die Lizenz gilt für eine Person. Eine Weitergabe an Dritte ist verboten.
+              Free: 1 Gerät, Pro: bis zu 3 Geräte.</li>
+            <li><strong>Zeitlich:</strong> Die Nutzung der Tarife Free und Pro ist zeitlich unbegrenzt, solange die
+              Bedingungen eingehalten werden. Beim Add-on Cloud richtet sich die Laufzeit nach dem monatlichen Abo.</li>
+            <li><strong>Örtlich:</strong> Es gibt keine örtliche Einschränkung. Sie können Eldrise weltweit nutzen.</li>
+            <li><strong>Technisch:</strong> Unterstützt werden aktuelle Versionen von Windows, macOS und Linux.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="abschnitt-4">
+        <h2 id="abschnitt-4">4. Haftungsbeschränkung</h2>
+        <div class="prose">
+          <!-- INSERT TEXT: Haftungsumfang und -ausschlüsse -->
+          <p>Wir stellen „Eldrise“ wie beschrieben bereit, können aber nicht garantieren, dass die Software immer völlig
+            fehlerfrei läuft. Soweit gesetzlich erlaubt, haften wir nicht für Datenverluste oder technische Probleme.
+            Unsere Haftung bei Vorsatz und grober Fahrlässigkeit bleibt davon unberührt.&nbsp;<br><br>Für die Inhalte,
+            Fotos, Dokumente und personenbezogenen Daten, die Sie in Eldrise speichern, exportieren oder weitergeben,
+            sind ausschließlich Sie selbst verantwortlich. Bitte beachten Sie insbesondere bei einer Weitergabe oder
+            Veröffentlichung die Rechte Dritter (z.B Urheberrecht, Recht am eigenen Bild nach § 78 UrhG und
+            Datenschutz).&nbsp;</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== Footer (auf allen Seiten identisch) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html" aria-current="page">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="mediennachweise.html">Mediennachweise</a></li>
+          <li><button type="button" class="footer-cookie" data-cookie-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <!-- INSERT TEXT: Copyright-Zeile -->
+      <p class="footer-note">© 2026 Eldrise Software GmbH</p>
+    </div>
+  </footer>
+</body>
+
+</html>

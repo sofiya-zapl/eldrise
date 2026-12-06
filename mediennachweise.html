@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mediennachweise – Eldrise</title>
+  <!-- INSERT TEXT: Meta-Beschreibung dieser Seite (ca. 150 Zeichen) -->
+  <meta name="description"
+    content="Mediennachweise und Urheberrechtsangaben für alle verwendeten Bilder, Grafiken, Schriftarten und Texte">
+  <link rel="icon" href="assets/img/logo-eldrise.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===== Cookie-Banner (Attrappe, auf allen Seiten identisch) ===== -->
+  <section id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title"
+    aria-describedby="cookie-text" tabindex="-1" hidden>
+    <div class="container cookie-inner">
+      <p id="cookie-title" class="cookie-title">Cookie-Einstellungen</p>
+      <!-- INSERT TEXT: Kurzer Hinweistext zum Einsatz von Cookies inkl. Verweis auf die Datenschutzerklärung -->
+      <p id="cookie-text" class="cookie-text">Wir verwenden technisch notwendige Cookies für den Betrieb dieser Website.
+        Optionale Cookies für Analyse und Marketing setzen wir nur mit Ihrer Zustimmung ein. Sie können Ihre Auswahl
+        jederzeit ändern. Weitere Infos finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn--primary" data-cookie="accept-all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--primary" data-cookie="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-cookie="toggle-prefs" aria-expanded="false"
+          aria-controls="cookie-prefs">Einstellungen anpassen</button>
+      </div>
+      <form id="cookie-prefs" class="cookie-prefs" hidden>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <div class="check">
+            <input type="checkbox" id="cookie-necessary" checked disabled aria-describedby="cookie-necessary-text">
+            <label for="cookie-necessary">Technisch notwendig (immer aktiv)</label>
+            <!-- INSERT TEXT: Beschreibung der technisch notwendigen Cookies -->
+            <p id="cookie-necessary-text">Diese Cookies sind für die Grundfunktionen der Website erforderlich und können
+              nicht deaktiviert werden</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-analytics" aria-describedby="cookie-analytics-text">
+            <label for="cookie-analytics">Analyse-Tools</label>
+            <!-- INSERT TEXT: Beschreibung der Analyse-Cookies -->
+            <p id="cookie-analytics-text">Helfen uns zu verstehen, wie unsere Website genutzt wird, damit wir den
+              Webshop verbessern können</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-marketing" aria-describedby="cookie-marketing-text">
+            <label for="cookie-marketing">Marketing</label>
+            <!-- INSERT TEXT: Beschreibung der Marketing-Cookies -->
+            <p id="cookie-marketing-text">Werden verwendet, um passende Hinweise und Angebote zu unseren
+              Software-Editionen anzuzeigen</p>
+          </div>
+        </fieldset>
+        <div><button type="submit" class="btn btn--secondary">Auswahl speichern</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Header (auf allen Seiten identisch) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eldrise – Startseite">
+        <img src="assets/img/logo-eldrise.svg" alt="" width="26" height="32">
+        <span>Eldrise</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="hauptnavigation">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <nav id="hauptnavigation" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container page-head">
+      <h1>Mediennachweise</h1>
+      <!-- INSERT TEXT: Einleitung zu Urheberrecht und Mediennachweisen -->
+      <p>Eine Übersicht aller auf dieser Website verwendeten Medien, Schriftarten und Inhalte inklusive Urheber- und
+        Lizenzangaben.</p>
+    </div>
+
+    <section class="section" aria-labelledby="nachweise-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="nachweise-title">Verwendete Medien</h2>
+        </div>
+        <!-- INSERT TEXT: Zeilen ergänzen/anpassen – eine Zeile pro Medium -->
+        <div class="table-wrap" role="region" aria-labelledby="nachweise-caption" tabindex="0">
+          <table class="table">
+            <caption id="nachweise-caption">Übersicht der verwendeten Medien mit Urheber und Lizenz</caption>
+            <thead>
+              <tr>
+                <th scope="col">Medium / Datei</th>
+                <th scope="col">Medienart</th>
+                <th scope="col">Urheber / Quelle</th>
+                <th scope="col">Lizenz</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">assets/img/eldrise-stammbaum-ansicht.webp</th>
+                <td>Bild (UI-Mockup)</td>
+                <td>KI-generiert (Google Gemini)</td>
+                <td>KI-generierte Grafik</td>
+              </tr>
+              <tr>
+                <th scope="row">assets/img/familie-am-laptop.jpg</th>
+                <td>Bild (Foto)</td>
+                <td>Gustavo Fring, <a href="https://www.pexels.com/photo/7489079/">pexels.com/photo/7489079</a></td>
+                <td><a href="https://www.pexels.com/license/">Pexels-Lizenz</a> (kostenlose Nutzung)</td>
+              </tr>
+              <tr>
+                <th scope="row">assets/img/team-illustration.jpg</th>
+                <td>Grafik (Illustration)</td>
+                <td>jcomp, <a
+                    href="https://www.magnific.com/free-vector/company-business-members-discussion-with-team-members-flat-hand-drawn-illustration_13664397.htm">magnific.com
+                    (Nr. 13664397)</a></td>
+                <td>Kostenlose Magnific-Lizenz (Namensnennung erforderlich)</td>
+              </tr>
+              <tr>
+                <th scope="row">assets/img/logo-eldrise.svg</th>
+                <td>Grafik (Bildmarke)</td>
+                <td>Eldrise Software GmbH (Eigenwerk)</td>
+                <td>Eigenwerk</td>
+              </tr>
+              <tr>
+                <th scope="row">Lora (assets/fonts/lora-*.woff2)</th>
+                <td>Schriftart (Überschriften, Logo)</td>
+                <td>The Lora Project Authors, github.com/cyrealtype/Lora-Cyrillic</td>
+                <td>SIL Open Font License 1.1 (assets/fonts/OFL-Lora.txt)</td>
+              </tr>
+              <tr>
+                <th scope="row">Inter (assets/fonts/inter-*.woff2)</th>
+                <td>Schriftart (Fließtext, Buttons, Tabellen)</td>
+                <td>The Inter Project Authors, github.com/rsms/inter</td>
+                <td>SIL Open Font License 1.1 (assets/fonts/OFL-Inter.txt)</td>
+              </tr>
+              <tr>
+                <th scope="row">Texte der Website</th>
+                <td>Text</td>
+                <td>Eldrise Software GmbH (Eigenwerk)</td>
+                <td>Eigenwerk</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (auf allen Seiten identisch) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="mediennachweise.html" aria-current="page">Mediennachweise</a></li>
+          <li><button type="button" class="footer-cookie" data-cookie-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <!-- INSERT TEXT: Copyright-Zeile -->
+      <p class="footer-note">© 2026 Eldrise Software GmbH</p>
+    </div>
+  </footer>
+</body>
+
+</html>

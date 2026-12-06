@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Über uns – Eldrise</title>
+  <!-- INSERT TEXT: Meta-Beschreibung dieser Seite (ca. 150 Zeichen) -->
+  <meta name="description"
+    content="Erfahren Sie mehr über Eldrise Software GmbH, unser Team sowie unsere Wort-, Bild- und Farbmarke und die Nizza-Klassifikation.">
+  <link rel="icon" href="assets/img/logo-eldrise.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===== Cookie-Banner (Attrappe, auf allen Seiten identisch) ===== -->
+  <section id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title"
+    aria-describedby="cookie-text" tabindex="-1" hidden>
+    <div class="container cookie-inner">
+      <p id="cookie-title" class="cookie-title">Cookie-Einstellungen</p>
+      <!-- INSERT TEXT: Kurzer Hinweistext zum Einsatz von Cookies inkl. Verweis auf die Datenschutzerklärung -->
+      <p id="cookie-text" class="cookie-text">Wir verwenden technisch notwendige Cookies für den Betrieb dieser Website.
+        Optionale Cookies für Analyse und Marketing setzen wir nur mit Ihrer Zustimmung ein. Sie können Ihre Auswahl
+        jederzeit ändern. Weitere Infos finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn--primary" data-cookie="accept-all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--primary" data-cookie="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-cookie="toggle-prefs" aria-expanded="false"
+          aria-controls="cookie-prefs">Einstellungen anpassen</button>
+      </div>
+      <form id="cookie-prefs" class="cookie-prefs" hidden>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <div class="check">
+            <input type="checkbox" id="cookie-necessary" checked disabled aria-describedby="cookie-necessary-text">
+            <label for="cookie-necessary">Technisch notwendig (immer aktiv)</label>
+            <!-- INSERT TEXT: Beschreibung der technisch notwendigen Cookies -->
+            <p id="cookie-necessary-text">Diese Cookies sind für die Grundfunktionen der Website erforderlich und können
+              nicht deaktiviert werden</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-analytics" aria-describedby="cookie-analytics-text">
+            <label for="cookie-analytics">Analyse-Tools</label>
+            <!-- INSERT TEXT: Beschreibung der Analyse-Cookies -->
+            <p id="cookie-analytics-text">Helfen uns zu verstehen, wie unsere Website genutzt wird, damit wir den
+              Webshop verbessern können</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-marketing" aria-describedby="cookie-marketing-text">
+            <label for="cookie-marketing">Marketing</label>
+            <!-- INSERT TEXT: Beschreibung der Marketing-Cookies -->
+            <p id="cookie-marketing-text">Werden verwendet, um passende Hinweise und Angebote zu unseren
+              Software-Editionen anzuzeigen</p>
+          </div>
+        </fieldset>
+        <div><button type="submit" class="btn btn--secondary">Auswahl speichern</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Header (auf allen Seiten identisch) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eldrise – Startseite">
+        <img src="assets/img/logo-eldrise.svg" alt="" width="26" height="32">
+        <span>Eldrise</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="hauptnavigation">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <nav id="hauptnavigation" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="about.html" aria-current="page">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container page-head page-head--media">
+      <div class="page-head-text">
+        <h1>Über uns</h1>
+        <!-- INSERT TEXT: Kurze Einleitung zur Seite -->
+        <p>Eldrise ist ein Software-Startup mit Sitz in Wien. Wir entwickeln ein Programm zur Erstellung und Verwaltung
+          von Familienstammbäumen sowie zur Organisation von Dokumenten, Quellen und Registereinträgen. So können sowohl
+          Einsteigerinnen und Einsteiger als auch erfahrene Familienforscherinnen und Familienforscher ihre Wurzeln klar
+          und strukturiert dokumentieren. Unser Ziel ist es, Familiengeschichte für alle Generationen greifbar,
+          übersichtlich und dauerhaft zu bewahren.</p>
+      </div>
+      <img class="page-head-image" src="assets/img/team-illustration.jpg"
+        alt="Illustration: Vier Teammitglieder besprechen sich an einem Sofa, eine Person arbeitet am Laptop."
+        width="530" height="420">
+    </div>
+
+    <!-- ===== Unternehmen & Team ===== -->
+    <section class="section" aria-labelledby="unternehmen-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="unternehmen-title">Unternehmen &amp; Team</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <!-- INSERT TEXT: Teammitglied 1 – Name, Rolle, Kurzvorstellung -->
+            <h3>Softwareentwicklung (2 Personen)</h3>
+            <p>Entwicklung der Desktop-Anwendung, Datenstruktur und Exportfunktionen</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Teammitglied 2 – Name, Rolle, Kurzvorstellung -->
+            <h3>UI/UX-Design (1 Person)</h3>
+            <p>Gestaltung einer klaren, intuitiven und barrierefreien Benutzeroberfläche</p>
+          </article>
+          <article class="card">
+            <!-- INSERT TEXT: Teammitglied 3 – Name, Rolle, Kurzvorstellung -->
+            <h3>Marketing and Support (1 Person)</h3>
+            <p>Kundenbetreuung, Kommunikation und administrative Aufgaben</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Unsere Marken ===== -->
+    <section class="section" aria-labelledby="marken-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="marken-title">Unsere Marken</h2>
+          <!-- INSERT TEXT: Einleitung zu den Marken -->
+          <p>Um unsere Identität klar und wiedererkennbar zu gestalten, verwenden wir drei unterschiedliche Markenformen
+          </p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Wortmarke</h3>
+            <p class="wordmark-sample">Eldrise</p>
+            <!-- INSERT TEXT: Erläuterung der Wortmarke -->
+            <p>Der Name verbindet den Gedanken an Vorfahren („Elder“) mit Wachstum („Rise“). Er steht für die Verbindung
+              von bewahrter Familiengeschichte und moderner Software</p>
+          </article>
+
+          <article class="card">
+            <h3>Bildmarke</h3>
+            <div class="figure-mark">
+              <!-- INSERT TEXT: Alternativtext der Bildmarke anpassen -->
+              <img src="assets/img/logo-eldrise.svg"
+                alt="Bildmarke von Eldrise: Ein stilisierter olivgrüner Baum mit Ästen und einem kleinen Punkt darunter"
+                width="78" height="96">
+            </div>
+            <!-- INSERT TEXT: Erläuterung der Bildmarke -->
+            <p>Unsere Bildmarke zeigt einen stark vereinfachten, organischen Baum mit vielen verzweigten Ästen.  Er ist
+              eine direkte Darstellung eines Familienstammbaums. Der kleine Punkt unter dem Baum steht für den Ursprung,
+              die erste Person, aus der alles wächst </p>
+          </article>
+
+          <article class="card">
+            <h3>Farbmarke</h3>
+            <ul class="swatches">
+              <li class="swatch">
+                <span class="swatch-color swatch-color--olive" aria-hidden="true"></span>
+                <span class="swatch-label"><strong>Olivgrün</strong>#646943 · RGB(100, 105, 67)</span>
+              </li>
+              <li class="swatch">
+                <span class="swatch-color swatch-color--offwhite" aria-hidden="true"></span>
+                <span class="swatch-label"><strong>Warmes Off-White</strong>#F4F3EF · RGB(244, 243, 239)</span>
+              </li>
+            </ul>
+            <!-- INSERT TEXT: Erläuterung der Farbmarke -->
+            <p>Farbmarke ist das Olivgrün unseres Markenauftritts, eingesetzt auf hellem, warmem Grund. Die Farbe steht
+              für Beständigkeit, Natürlichkeit, Verlässlichkeit und historische Tiefe</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Nizza-Klassen ===== -->
+    <section class="section" aria-labelledby="nizza-title">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <h2 id="nizza-title">Nizza-Klassifikation</h2>
+          <!-- INSERT TEXT: Einleitung zur Nizza-Klassifikation -->
+          <p>Unsere Marken sind primär der Warenklasse 9 sowie ergänzend der Dienstleistungsklasse 42 zugeordnet</p>
+        </div>
+        <!-- INSERT TEXT: je Klasse Nummer, Bezeichnung und Begründung; Blöcke nach Bedarf kopieren -->
+        <div class="grid">
+          <article class="card">
+            <h3>Klasse 9 – Computersoftware</h3>
+            <p>Herunterladbare und gespeicherte Computersoftware zur Erstellung und Verwaltung von Familienstammbäumen
+            </p>
+          </article>
+          <article class="card">
+            <h3>Klasse 42 – Software- und Cloud-Dienstleistungen</h3>
+            <p>Bereitstellung von Cloud-Synchronisation und technischen Software-Dienstleistungen</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (auf allen Seiten identisch) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="mediennachweise.html">Mediennachweise</a></li>
+          <li><button type="button" class="footer-cookie" data-cookie-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <!-- INSERT TEXT: Copyright-Zeile -->
+      <p class="footer-note">© 2026 Eldrise Software GmbH</p>
+    </div>
+  </footer>
+</body>
+
+</html>

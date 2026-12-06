@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Eldrise</title>
+  <!-- INSERT TEXT: Meta-Beschreibung dieser Seite (ca. 150 Zeichen) -->
+  <meta name="description"
+    content="Kontaktieren Sie uns bei Fragen zur Software, zu Editionen oder zur Barrierefreiheit">
+  <link rel="icon" href="assets/img/logo-eldrise.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===== Cookie-Banner (Attrappe, auf allen Seiten identisch) ===== -->
+  <section id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title"
+    aria-describedby="cookie-text" tabindex="-1" hidden>
+    <div class="container cookie-inner">
+      <p id="cookie-title" class="cookie-title">Cookie-Einstellungen</p>
+      <!-- INSERT TEXT: Kurzer Hinweistext zum Einsatz von Cookies inkl. Verweis auf die Datenschutzerklärung -->
+      <p id="cookie-text" class="cookie-text">Wir verwenden technisch notwendige Cookies für den Betrieb dieser Website.
+        Optionale Cookies für Analyse und Marketing setzen wir nur mit Ihrer Zustimmung ein. Sie können Ihre Auswahl
+        jederzeit ändern. Weitere Infos finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn--primary" data-cookie="accept-all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--primary" data-cookie="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-cookie="toggle-prefs" aria-expanded="false"
+          aria-controls="cookie-prefs">Einstellungen anpassen</button>
+      </div>
+      <form id="cookie-prefs" class="cookie-prefs" hidden>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <div class="check">
+            <input type="checkbox" id="cookie-necessary" checked disabled aria-describedby="cookie-necessary-text">
+            <label for="cookie-necessary">Technisch notwendig (immer aktiv)</label>
+            <!-- INSERT TEXT: Beschreibung der technisch notwendigen Cookies -->
+            <p id="cookie-necessary-text">Diese Cookies sind für die Grundfunktionen der Website erforderlich und können
+              nicht deaktiviert werden</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-analytics" aria-describedby="cookie-analytics-text">
+            <label for="cookie-analytics">Analyse-Tools</label>
+            <!-- INSERT TEXT: Beschreibung der Analyse-Cookies -->
+            <p id="cookie-analytics-text">Helfen uns zu verstehen, wie unsere Website genutzt wird, damit wir den
+              Webshop verbessern können</p>
+          </div>
+          <div class="check">
+            <input type="checkbox" id="cookie-marketing" aria-describedby="cookie-marketing-text">
+            <label for="cookie-marketing">Marketing</label>
+            <!-- INSERT TEXT: Beschreibung der Marketing-Cookies -->
+            <p id="cookie-marketing-text">Werden verwendet, um passende Hinweise und Angebote zu unseren
+              Software-Editionen anzuzeigen</p>
+          </div>
+        </fieldset>
+        <div><button type="submit" class="btn btn--secondary">Auswahl speichern</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Header (auf allen Seiten identisch) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eldrise – Startseite">
+        <img src="assets/img/logo-eldrise.svg" alt="" width="26" height="32">
+        <span>Eldrise</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="hauptnavigation">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <nav id="hauptnavigation" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container page-head">
+      <h1>Kontakt</h1>
+      <!-- INSERT TEXT: Kurze Einleitung zur Seite -->
+      <p>Sie haben Fragen zu Eldrise, unseren Editionen oder zur Barrierefreiheit? Schreiben Sie uns gerne eine
+        Nachricht</p>
+    </div>
+
+    <section class="section" aria-label="Kontaktmöglichkeiten">
+      <div class="container grid grid--2">
+        <!-- ===== Kontaktdaten ===== -->
+        <section aria-labelledby="kontaktdaten-title" class="stack">
+          <h2 id="kontaktdaten-title">Kontaktdaten</h2>
+          <!-- INSERT TEXT: Kontaktdaten des Unternehmens -->
+          <address>
+            <dl class="contact-list">
+              <div>
+                <dt>Unternehmen</dt>
+                <dd>Eldrise Software GmbH</dd>
+              </div>
+              <div>
+                <dt>Anschrift</dt>
+                <dd>Karlsplatz 1, 1010 Wien, Österreich</dd>
+              </div>
+              <div>
+                <dt>E-Mail</dt>
+                <dd>kontakt@eldrise.at</dd>
+              </div>
+              <div>
+                <dt>Telefon</dt>
+                <dd>+43 1 222 33 44</dd>
+              </div>
+              <div>
+                <dt>Erreichbarkeit</dt>
+                <dd>Montag bis Freitag, 09:00 - 17:00 Uhr</dd>
+              </div>
+            </dl>
+          </address>
+        </section>
+
+        <!-- ===== Kontaktformular (Attrappe: es werden keine Daten gesendet) ===== -->
+        <section aria-labelledby="formular-title" class="stack">
+          <h2 id="formular-title">Nachricht senden</h2>
+          <form id="contact-form" class="form" novalidate>
+            <p class="form-hint">Alle Felder sind Pflichtfelder.</p>
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="field-error" id="name-error" data-error-required="Bitte geben Sie Ihren Namen ein."></p>
+            </div>
+
+            <div class="field">
+              <label for="email">E-Mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" data-error-required="Bitte geben Sie Ihre E-Mail-Adresse ein."
+                data-error-invalid="Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at."></p>
+            </div>
+
+            <div class="field">
+              <label for="nachricht">Nachricht</label>
+              <textarea id="nachricht" name="nachricht" rows="6" required aria-describedby="nachricht-error"></textarea>
+              <p class="field-error" id="nachricht-error" data-error-required="Bitte geben Sie Ihre Nachricht ein."></p>
+            </div>
+
+            <!-- INSERT TEXT: Datenschutzhinweis zum Formular -->
+            <p class="form-hint">Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet. Weitere
+              Informationen finden Sie in unserer  <a href="datenschutz.html">Datenschutzerklärung</a></p>
+
+            <div><button type="submit" class="btn btn--primary">Nachricht senden</button></div>
+
+            <!-- INSERT TEXT: Bestätigungsmeldung im Attribut data-message -->
+            <p id="form-status" class="form-status" role="status" aria-live="polite"
+              data-message="Vielen Dank für Ihre Nachricht! Wir melden uns in Kürze bei Ihnen (mocked)"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (auf allen Seiten identisch) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="mediennachweise.html">Mediennachweise</a></li>
+          <li><button type="button" class="footer-cookie" data-cookie-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <!-- INSERT TEXT: Copyright-Zeile -->
+      <p class="footer-note">© 2026 Eldrise Software GmbH</p>
+    </div>
+  </footer>
+</body>
+
+</html>
